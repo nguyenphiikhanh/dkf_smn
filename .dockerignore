@@ -1,0 +1,9 @@
+node_modules
+*.md
+infra/Dockerfile.*
+.github
+.git
+.idea
+dist
+.dockerignore
+.gitignore
